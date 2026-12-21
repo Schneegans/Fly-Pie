@@ -8,16 +8,17 @@ msgstr ""
 "Project-Id-Version: flypie\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-09-03 15:41+0200\n"
-"PO-Revision-Date: 2023-05-02 04:10+0000\n"
-"Last-Translator: Simon Schneegans <code@simonschneegans.de>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/fly-pie/core/sv/"
-">\n"
+"PO-Revision-Date: 2026-12-21 00:09+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/fly-pie/core/sv/>"
+"\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.18-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: src/common/actions/Shortcut.js:46
 msgid "Activate Shortcut"
@@ -417,6 +418,11 @@ msgid ""
 "\"Fire\" or \"Water\". A negation would be \"^(?!.*Fire)\" to match anything "
 "but \"Fire\". Remember to use the live preview to instantly see the results!"
 msgstr ""
+"Du kan använda detta för att filtrera de visade fönstren. Reguljära uttryck "
+"stöds. Använd en enkel sträng som \"Fire\" för att endast visa fönster vars "
+"titlar innehåller \"Fire\" (t.ex. Firefox). Använd \"Fire|Water\" för att "
+"matcha endera. En negation är \"^(?!.*Fire)\" för att matcha allt utom "
+"\"Fire\". Använd liveförhandsvisningen för att genast se resultatet!"
 
 #: src/common/menus/RunningApps.js:102
 msgid "Window Filter"
@@ -1469,7 +1475,7 @@ msgstr "Tutorial"
 
 #: resources/ui/gtk4/settings.ui:646 resources/ui/gtk3/settings.ui:657
 msgid "Press <b>Ctrl+Space</b> to open the default menu of Fly-Pie!"
-msgstr ""
+msgstr "Tryck på <b>Ctrl+Space</b> för att öppna Fly-Pies standardmeny!"
 
 #: resources/ui/gtk4/settings.ui:656 resources/ui/gtk3/settings.ui:667
 msgid ""
@@ -1477,6 +1483,10 @@ msgid ""
 "much more. This interactive tutorial will teach you how to use Fly-Pie most "
 "efficiently. Click the big button below to open a training menu!"
 msgstr ""
+"Du kan använda Fly-Pie för att starta program, simulera kortkommandon, öppna "
+"webbadresser och mycket annat. Den här interaktiva handledningen lär dig att "
+"använda Fly-Pie så effektivt som möjligt. Klicka på den stora knappen nedan "
+"för att öppna en övningsmeny!"
 
 #: resources/ui/gtk4/settings.ui:666 resources/ui/gtk3/settings.ui:677
 msgid ""
@@ -1487,6 +1497,12 @@ msgid ""
 "\n"
 "Once you feel comfortable, click <b>next</b> to learn more details!"
 msgstr ""
+"• Använd <b>vänster musknapp för att välja objekt</b>.\n"
+"• Använd <b>höger musknapp för att stänga menyn</b>.\n"
+"• Övningsmenyn är bara en lekplats, så det får ingen verklig effekt att "
+"välja objekt.\n"
+"\n"
+"När du känner dig bekväm klickar du på <b>nästa</b> för att lära dig mer!"
 
 #. The text of the big tutorial button.
 #: resources/ui/gtk4/settings.ui:686 resources/ui/gtk4/settings.ui:767
@@ -1495,18 +1511,20 @@ msgstr ""
 #: resources/ui/gtk3/settings.ui:775 resources/ui/gtk3/settings.ui:858
 #: resources/ui/gtk3/settings.ui:998 resources/ui/gtk3/settings.ui:1081
 msgid "<big><b>Open the training Menu!</b></big>"
-msgstr ""
+msgstr "<big><b>Öppna övningsmenyn!</b></big>"
 
 #. This is a heading.
 #: resources/ui/gtk4/settings.ui:718 resources/ui/gtk3/settings.ui:727
 msgid "You can click anywhere!"
-msgstr ""
+msgstr "Du kan klicka var som helst!"
 
 #: resources/ui/gtk4/settings.ui:736 resources/ui/gtk3/settings.ui:744
 msgid ""
 "It does not matter whether you click directly on an item or at the edge of "
 "your screen as long as your mouse pointer remains in the item's wedge."
 msgstr ""
+"Det spelar ingen roll om du klickar direkt på ett objekt eller vid skärmens "
+"kant, så länge muspekaren är kvar i objektets sektor."
 
 #: resources/ui/gtk4/settings.ui:747 resources/ui/gtk3/settings.ui:755
 msgid ""
@@ -1517,11 +1535,17 @@ msgid ""
 "\n"
 "Click <b>next</b> for a practice session!"
 msgstr ""
+"<b>Objekt väljs genom att klicka var som helst i respektive sektor</b>.\n"
+"\n"
+"Du behöver inte heller vänta på att animeringen ska bli klar eftersom "
+"undermenyns sektorer visas direkt runt platsen där du klickade.\n"
+"\n"
+"Klicka på <b>nästa</b> för att öva!"
 
 #. This is a heading.
 #: resources/ui/gtk4/settings.ui:799 resources/ui/gtk3/settings.ui:805
 msgid "Practice Session I"
-msgstr ""
+msgstr "Övning I"
 
 #: resources/ui/gtk4/settings.ui:808 resources/ui/gtk3/settings.ui:814
 #, javascript-format
@@ -1532,27 +1556,32 @@ msgid ""
 "Once you are pleased with your result, click <b>next</b> to learn about Fly-"
 "Pie's Marking Mode!"
 msgstr ""
+"I den här övningen öppnar du menyn genom att klicka på den stora knappen. "
+"Välj sedan \"%s\" så snabbt som möjligt. Kan du få guldmedaljen?\n"
+"\n"
+"När du är nöjd med resultatet klickar du på <b>nästa</b> för att lära dig om "
+"Fly-Pies gestläge!"
 
 #. ms = milliseconds
 #: resources/ui/gtk4/settings.ui:881 resources/ui/gtk3/settings.ui:887
 msgid "Unlocked at less than 3000 ms"
-msgstr ""
+msgstr "Låses upp vid mindre än 3000 ms"
 
 #. ms = milliseconds
 #: resources/ui/gtk4/settings.ui:901 resources/ui/gtk3/settings.ui:907
 msgid "Unlocked at less than 2000 ms"
-msgstr ""
+msgstr "Låses upp vid mindre än 2000 ms"
 
 #. ms = milliseconds
 #: resources/ui/gtk4/settings.ui:922 resources/ui/gtk4/settings.ui:1108
 #: resources/ui/gtk3/settings.ui:928 resources/ui/gtk3/settings.ui:1109
 msgid "Unlocked at less than 1000 ms"
-msgstr ""
+msgstr "Låses upp vid mindre än 1000 ms"
 
 #. This is a heading.
 #: resources/ui/gtk4/settings.ui:949 resources/ui/gtk3/settings.ui:953
 msgid "The Marking Mode of Fly-Pie"
-msgstr ""
+msgstr "Gestläget i Fly-Pie"
 
 #: resources/ui/gtk4/settings.ui:967 resources/ui/gtk3/settings.ui:970
 msgid ""
@@ -1560,6 +1589,9 @@ msgid ""
 "gestures</b>! To enter Marking Mode, click and drag an item. As soon as you "
 "pause dragging or make a turn, the item will be selected."
 msgstr ""
+"<b>Gestläget</b> i Fly-Pie låter dig välja objekt genom att <b>rita gester</"
+"b>! För att gå in i gestläget klickar du på ett objekt och drar det. Så "
+"snart du pausar dragningen eller svänger väljs objektet."
 
 #: resources/ui/gtk4/settings.ui:977 resources/ui/gtk3/settings.ui:980
 msgid ""
@@ -1571,11 +1603,17 @@ msgid ""
 "gesture of straight parts. <b>Do not draw curvy paths but rather expressive "
 "zig-zag-lines!</b>"
 msgstr ""
+"Försök komma ihåg vägen till ett objekt. Öppna menyn och <b>rita vägen med "
+"musen</b>. Du kan börja med enskilda delar av vägen eller försöka rita hela "
+"vägen!\n"
+"\n"
+"Det kan gå bättre om du bygger gesten av raka delar. <b>Undvik böjda banor "
+"och rita tydliga sicksacklinjer!</b>"
 
 #. This is a heading.
 #: resources/ui/gtk4/settings.ui:1027 resources/ui/gtk3/settings.ui:1028
 msgid "Practice Session II"
-msgstr ""
+msgstr "Övning II"
 
 #: resources/ui/gtk4/settings.ui:1036 resources/ui/gtk3/settings.ui:1037
 #, javascript-format
@@ -1587,21 +1625,26 @@ msgid ""
 "Once you are pleased with your result, click <b>next</b> to learn some final "
 "tips and tricks!"
 msgstr ""
+"Välj återigen \"%s\" så snabbt som möjligt. Nu när du har lärt dig gestläget "
+"är tiden för att få guldmedaljen mycket kortare!\n"
+"\n"
+"När du är nöjd med resultatet klickar du på <b>nästa</b> för att lära dig "
+"några sista tips och knep!"
 
 #. ms = milliseconds
 #: resources/ui/gtk4/settings.ui:1128 resources/ui/gtk3/settings.ui:1129
 msgid "Unlocked at less than 750 ms"
-msgstr ""
+msgstr "Låses upp vid mindre än 750 ms"
 
 #. ms = milliseconds
 #: resources/ui/gtk4/settings.ui:1149 resources/ui/gtk3/settings.ui:1150
 msgid "Unlocked at less than 500 ms"
-msgstr ""
+msgstr "Låses upp vid mindre än 500 ms"
 
 #. The user finished the tutorial. Yay!
 #: resources/ui/gtk4/settings.ui:1183 resources/ui/gtk3/settings.ui:1182
 msgid "Congratulations!"
-msgstr ""
+msgstr "Gratulerar!"
 
 #. Use a similarly bad pun for "Pielot" that works in your language, if you want. Who doesn't love puns? xD
 #: resources/ui/gtk4/settings.ui:1194 resources/ui/gtk3/settings.ui:1193
@@ -1621,91 +1664,105 @@ msgid ""
 "free to report this on <a href=\"https://github.com/Schneegans/Fly-Pie/issues"
 "\">Github</a>."
 msgstr ""
+"Gratulerar! Om du lyckades låsa upp de flesta medaljerna använder du Fly-Pie "
+"som ett riktigt proffs!\n"
+"\n"
+"Nu kan du använda de andra sidorna i inställningsdialogen för att anpassa "
+"Fly-Pie som du vill. Det finns många alternativ! Skapa så många menyer och "
+"så djupa hierarkier du vill. Försök dock begränsa antalet objekt per "
+"undermeny till <b>högst tolv objekt</b>. Fler än så minskar effektiviteten "
+"avsevärt.\n"
+"\n"
+"Om du gillar Fly-Pie får du gärna lämna ett positivt omdöme på <a "
+"href=\"https://extensions.gnome.org/extension/3433/fly-pie/\">"
+"extensions.gnome.org</a>! Om du stöter på ett 🐞️ fel eller har ett önskemål "
+"om en funktion kan du rapportera det på <a href=\"https://github.com/"
+"Schneegans/Fly-Pie/issues\">GitHub</a>."
 
 #. Button for tutorial navigation. Goes back one page.
 #: resources/ui/gtk4/settings.ui:1241 resources/ui/gtk3/settings.ui:1241
 msgid "Previous"
-msgstr ""
+msgstr "Föregående"
 
 #. Button for tutorial navigation. Goes to the next page.
 #: resources/ui/gtk4/settings.ui:1298 resources/ui/gtk3/settings.ui:1298
 msgid "Next"
-msgstr ""
+msgstr "Nästa"
 
 #. Caption of the settings page in the window's titlebar.
 #: resources/ui/gtk4/settings.ui:1334 resources/ui/gtk3/settings.ui:4481
 msgid "Settings"
-msgstr ""
+msgstr "Inställningar"
 
 #: resources/ui/gtk4/settings.ui:1372 resources/ui/gtk4/settings.ui:1594
 #: resources/ui/gtk3/settings.ui:1370 resources/ui/gtk3/settings.ui:1591
 msgid "Global Appearance Settings"
-msgstr ""
+msgstr "Globala utseendeinställningar"
 
 #: resources/ui/gtk4/settings.ui:1382 resources/ui/gtk3/settings.ui:1380
 msgid "These settings affect all menu items."
-msgstr ""
+msgstr "Dessa inställningar påverkar alla menyobjekt."
 
 #: resources/ui/gtk4/settings.ui:1400 resources/ui/gtk3/settings.ui:1398
 msgid "Animation Duration"
-msgstr ""
+msgstr "Animeringens längd"
 
 #: resources/ui/gtk4/settings.ui:1414 resources/ui/gtk3/settings.ui:1412
 msgid "Global Scaling"
-msgstr ""
+msgstr "Global skalning"
 
 #. Please keep this short!
 #: resources/ui/gtk4/settings.ui:1424 resources/ui/gtk3/settings.ui:1422
 msgid "Independent of the preset."
-msgstr ""
+msgstr "Oberoende av förinställningen."
 
 #: resources/ui/gtk4/settings.ui:1475 resources/ui/gtk4/settings.ui:2133
 #: resources/ui/gtk4/settings.ui:2834 resources/ui/gtk4/settings.ui:3072
 #: resources/ui/gtk3/settings.ui:1473 resources/ui/gtk3/settings.ui:2125
 #: resources/ui/gtk3/settings.ui:2821 resources/ui/gtk3/settings.ui:3043
 msgid "Background Color"
-msgstr ""
+msgstr "Bakgrundsfärg"
 
 #: resources/ui/gtk4/settings.ui:1485 resources/ui/gtk3/settings.ui:1483
 msgid "Font"
-msgstr ""
+msgstr "Teckensnitt"
 
 #: resources/ui/gtk4/settings.ui:1495 resources/ui/gtk3/settings.ui:1493
 msgid "Label Font"
-msgstr ""
+msgstr "Etikettens teckensnitt"
 
 #: resources/ui/gtk4/settings.ui:1505 resources/ui/gtk3/settings.ui:1503
 msgid "Text Color"
-msgstr ""
+msgstr "Textfärg"
 
 #: resources/ui/gtk4/settings.ui:1579 resources/ui/gtk3/settings.ui:1577
 msgid "Animation Mode"
-msgstr ""
+msgstr "Animeringsläge"
 
 #: resources/ui/gtk4/settings.ui:1627 resources/ui/gtk4/settings.ui:2234
 #: resources/ui/gtk3/settings.ui:1619 resources/ui/gtk3/settings.ui:2221
 msgid "Center Appearance"
-msgstr ""
+msgstr "Mittobjektets utseende"
 
 #: resources/ui/gtk4/settings.ui:1637 resources/ui/gtk3/settings.ui:1629
 msgid "The center element shows the currently hovered child's name."
-msgstr ""
+msgstr "Mittobjektet visar namnet på det underobjekt som pekaren är över."
 
 #. Hovered: When the mouse pointer is over the item
 #: resources/ui/gtk4/settings.ui:1653 resources/ui/gtk3/settings.ui:1645
 msgid "With Hovered Child"
-msgstr ""
+msgstr "Med pekaren över ett underobjekt"
 
 #. Hovered: When the mouse pointer is over the item
 #: resources/ui/gtk4/settings.ui:1666 resources/ui/gtk3/settings.ui:1658
 msgid "Without Hovered Child"
-msgstr ""
+msgstr "Utan pekaren över ett underobjekt"
 
 #: resources/ui/gtk4/settings.ui:1696 resources/ui/gtk4/settings.ui:2628
 #: resources/ui/gtk4/settings.ui:3185 resources/ui/gtk3/settings.ui:1688
 #: resources/ui/gtk3/settings.ui:2615 resources/ui/gtk3/settings.ui:3160
 msgid "Size"
-msgstr ""
+msgstr "Storlek"
 
 #: resources/ui/gtk4/settings.ui:1747 resources/ui/gtk4/settings.ui:1798
 #: resources/ui/gtk4/settings.ui:1950 resources/ui/gtk4/settings.ui:2001
@@ -1716,7 +1773,7 @@ msgstr ""
 #: resources/ui/gtk3/settings.ui:2361 resources/ui/gtk3/settings.ui:2422
 #: resources/ui/gtk3/settings.ui:2518 resources/ui/gtk3/settings.ui:2589
 msgid "Saturation"
-msgstr ""
+msgstr "Mättnad"
 
 #: resources/ui/gtk4/settings.ui:1764 resources/ui/gtk4/settings.ui:1808
 #: resources/ui/gtk4/settings.ui:1967 resources/ui/gtk4/settings.ui:2011
@@ -1727,7 +1784,7 @@ msgstr ""
 #: resources/ui/gtk3/settings.ui:2378 resources/ui/gtk3/settings.ui:2412
 #: resources/ui/gtk3/settings.ui:2535 resources/ui/gtk3/settings.ui:2579
 msgid "Luminance"
-msgstr ""
+msgstr "Luminans"
 
 #: resources/ui/gtk4/settings.ui:1781 resources/ui/gtk4/settings.ui:1818
 #: resources/ui/gtk4/settings.ui:1984 resources/ui/gtk4/settings.ui:2021
@@ -1738,7 +1795,7 @@ msgstr ""
 #: resources/ui/gtk3/settings.ui:2395 resources/ui/gtk3/settings.ui:2432
 #: resources/ui/gtk3/settings.ui:2552 resources/ui/gtk3/settings.ui:2569
 msgid "Opacity"
-msgstr ""
+msgstr "Opacitet"
 
 #. Keep this very short! Try to use not more than six or seven letters. This is a label of the coloring type radio button group. Fixed = not changing dynamically
 #: resources/ui/gtk4/settings.ui:1839 resources/ui/gtk4/settings.ui:1903
@@ -1748,7 +1805,7 @@ msgstr ""
 #: resources/ui/gtk3/settings.ui:2305 resources/ui/gtk3/settings.ui:2462
 #: resources/ui/gtk3/settings.ui:3058 resources/ui/gtk3/settings.ui:3111
 msgid "Fixed"
-msgstr ""
+msgstr "Fast"
 
 #. Keep this very short! Try to use not more than six or seven letters. This is a label of the coloring type radio button group. Auto = changing dynamically
 #: resources/ui/gtk4/settings.ui:1846 resources/ui/gtk4/settings.ui:1910
@@ -1756,43 +1813,43 @@ msgstr ""
 #: resources/ui/gtk3/settings.ui:1840 resources/ui/gtk3/settings.ui:1906
 #: resources/ui/gtk3/settings.ui:2313 resources/ui/gtk3/settings.ui:2470
 msgid "Auto"
-msgstr ""
+msgstr "Automatiskt"
 
 #: resources/ui/gtk4/settings.ui:2079 resources/ui/gtk4/settings.ui:2791
 #: resources/ui/gtk3/settings.ui:2075 resources/ui/gtk3/settings.ui:2778
 msgid "Icon Opacity"
-msgstr ""
+msgstr "Ikonens opacitet"
 
 #: resources/ui/gtk4/settings.ui:2122 resources/ui/gtk4/settings.ui:2885
 #: resources/ui/gtk3/settings.ui:2114 resources/ui/gtk3/settings.ui:2867
 msgid "Icon Scale"
-msgstr ""
+msgstr "Ikonens skala"
 
 #: resources/ui/gtk4/settings.ui:2152 resources/ui/gtk4/settings.ui:2904
 #: resources/ui/gtk3/settings.ui:2143 resources/ui/gtk3/settings.ui:2885
 msgid "Icon Crop"
-msgstr ""
+msgstr "Beskärning av ikon"
 
 #: resources/ui/gtk4/settings.ui:2203 resources/ui/gtk4/settings.ui:2955
 #: resources/ui/gtk4/settings.ui:3347 resources/ui/gtk3/settings.ui:2193
 #: resources/ui/gtk3/settings.ui:2935 resources/ui/gtk3/settings.ui:3318
 msgid "Background Image"
-msgstr ""
+msgstr "Bakgrundsbild"
 
 #: resources/ui/gtk4/settings.ui:2267 resources/ui/gtk4/settings.ui:2986
 #: resources/ui/gtk3/settings.ui:2248 resources/ui/gtk3/settings.ui:2963
 msgid "Children Appearance"
-msgstr ""
+msgstr "Underobjektens utseende"
 
 #: resources/ui/gtk4/settings.ui:2277 resources/ui/gtk3/settings.ui:2258
 msgid "Child items are styled differently when their wedge is hovered."
-msgstr ""
+msgstr "Underobjekten får ett annat utseende när pekaren är över deras sektor."
 
 #. When the mouse pointer is NOT over the item
 #: resources/ui/gtk4/settings.ui:2293 resources/ui/gtk4/settings.ui:3045
 #: resources/ui/gtk3/settings.ui:2274 resources/ui/gtk3/settings.ui:3016
 msgid "Standard State"
-msgstr ""
+msgstr "Normalt tillstånd"
 
 #. Hovered: When the mouse pointer is over the item
 #. When the mouse pointer is over the item
@@ -1801,7 +1858,7 @@ msgstr ""
 #: resources/ui/gtk4/settings.ui:2306 resources/ui/gtk4/settings.ui:3602
 #: resources/ui/gtk3/settings.ui:2287 resources/ui/gtk3/settings.ui:3563
 msgid "Hovered State"
-msgstr ""
+msgstr "Pekartillstånd"
 
 #. Keep this very short! Try to use not more than six or seven letters. This is a label of the coloring type radio button group. Parent = use the parent's setting
 #: resources/ui/gtk4/settings.ui:2337 resources/ui/gtk4/settings.ui:2491
@@ -1809,55 +1866,57 @@ msgstr ""
 #: resources/ui/gtk3/settings.ui:2321 resources/ui/gtk3/settings.ui:2478
 #: resources/ui/gtk3/settings.ui:3066 resources/ui/gtk3/settings.ui:3119
 msgid "Parent"
-msgstr ""
+msgstr "Överordnat objekt"
 
 #: resources/ui/gtk4/settings.ui:2639 resources/ui/gtk4/settings.ui:3196
 #: resources/ui/gtk3/settings.ui:2626 resources/ui/gtk3/settings.ui:3171
 msgid "Offset"
-msgstr ""
+msgstr "Förskjutning"
 
 #. Draw above (grand)children items. There's an explanation string below in the application.
 #: resources/ui/gtk4/settings.ui:2750 resources/ui/gtk4/settings.ui:3285
 #: resources/ui/gtk3/settings.ui:2737 resources/ui/gtk3/settings.ui:3260
 msgid "Draw Above"
-msgstr ""
+msgstr "Rita ovanpå"
 
 #: resources/ui/gtk4/settings.ui:2760 resources/ui/gtk3/settings.ui:2747
 msgid "Render children above the center item."
-msgstr ""
+msgstr "Rita underobjekt ovanför mittobjektet."
 
 #: resources/ui/gtk4/settings.ui:3019 resources/ui/gtk4/settings.ui:3378
 #: resources/ui/gtk3/settings.ui:2990 resources/ui/gtk3/settings.ui:3346
 msgid "Grandchildren Appearance"
-msgstr ""
+msgstr "Underobjektens underobjekt"
 
 #: resources/ui/gtk4/settings.ui:3029 resources/ui/gtk3/settings.ui:3000
 msgid ""
 "Grandchild items are styled differently when their parent item's wedge is "
 "hovered."
 msgstr ""
+"Underobjektens underobjekt får ett annat utseende när pekaren är över det "
+"överordnade objektets sektor."
 
 #. Hovered: When the mouse pointer is over the item
 #: resources/ui/gtk4/settings.ui:3058 resources/ui/gtk3/settings.ui:3029
 msgid "With Hovered Parent"
-msgstr ""
+msgstr "Med pekaren över överordnat objekt"
 
 #: resources/ui/gtk4/settings.ui:3295 resources/ui/gtk3/settings.ui:3270
 msgid "Render grandchildren above children items."
-msgstr ""
+msgstr "Rita underobjektens underobjekt ovanför underobjekten."
 
 #: resources/ui/gtk4/settings.ui:3412 resources/ui/gtk4/settings.ui:3652
 #: resources/ui/gtk3/settings.ui:3373 resources/ui/gtk3/settings.ui:3612
 msgid "Wedge Appearance"
-msgstr ""
+msgstr "Sektorns utseende"
 
 #: resources/ui/gtk4/settings.ui:3422 resources/ui/gtk3/settings.ui:3383
 msgid "Clicking inside a wedge will activate the corresponding item."
-msgstr ""
+msgstr "Om du klickar i en sektor aktiveras motsvarande objekt."
 
 #: resources/ui/gtk4/settings.ui:3445 resources/ui/gtk3/settings.ui:3406
 msgid "Inner Radius"
-msgstr ""
+msgstr "Innerradie"
 
 #. Keep the individual lines short (around 30 characters max)! You can use up to three lines if you want.
 #: resources/ui/gtk4/settings.ui:3456 resources/ui/gtk3/settings.ui:3417
@@ -1865,227 +1924,244 @@ msgid ""
 "Clicking inside the inner radius\n"
 "will cancel the selection."
 msgstr ""
+"Ett klick innanför innerradien\n"
+"avbryter valet."
 
 #: resources/ui/gtk4/settings.ui:3477 resources/ui/gtk3/settings.ui:3438
 msgid "Wedge Separator Color"
-msgstr ""
+msgstr "Sektoravskiljarens färg"
 
 #: resources/ui/gtk4/settings.ui:3489 resources/ui/gtk3/settings.ui:3450
 msgid "Wedge Separator Thickness"
-msgstr ""
+msgstr "Sektoravskiljarens tjocklek"
 
 #: resources/ui/gtk4/settings.ui:3527 resources/ui/gtk3/settings.ui:3488
 msgid "Wedge Color"
-msgstr ""
+msgstr "Sektorfärg"
 
 #: resources/ui/gtk4/settings.ui:3539 resources/ui/gtk3/settings.ui:3500
 msgid "Wedge Size"
-msgstr ""
+msgstr "Sektorstorlek"
 
 #. When the mouse pointer is NOT over the item
 #: resources/ui/gtk4/settings.ui:3589 resources/ui/gtk3/settings.ui:3550
 msgid "Inactive State"
-msgstr ""
+msgstr "Inaktivt tillstånd"
 
 #: resources/ui/gtk4/settings.ui:3685 resources/ui/gtk4/settings.ui:3790
 #: resources/ui/gtk3/settings.ui:3639 resources/ui/gtk3/settings.ui:3743
 msgid "Trace Appearance"
-msgstr ""
+msgstr "Spårets utseende"
 
 #: resources/ui/gtk4/settings.ui:3695 resources/ui/gtk3/settings.ui:3649
 msgid "The trace is the connecting line between selected menu items."
-msgstr ""
+msgstr "Spåret är linjen som förbinder valda menyobjekt."
 
 #: resources/ui/gtk4/settings.ui:3712 resources/ui/gtk3/settings.ui:3666
 msgid "Thickness"
-msgstr ""
+msgstr "Tjocklek"
 
 #: resources/ui/gtk4/settings.ui:3723 resources/ui/gtk3/settings.ui:3677
 msgid "Color"
-msgstr ""
+msgstr "Färg"
 
 #: resources/ui/gtk4/settings.ui:3775 resources/ui/gtk3/settings.ui:3729
 msgid "Minimum Segment Length"
-msgstr ""
+msgstr "Minsta segmentlängd"
 
 #: resources/ui/gtk4/settings.ui:3824 resources/ui/gtk4/settings.ui:3950
 #: resources/ui/gtk3/settings.ui:3771 resources/ui/gtk3/settings.ui:3896
 msgid "Touch Button Settings"
-msgstr ""
+msgstr "Inställningar för pekknappar"
 
 #: resources/ui/gtk4/settings.ui:3834 resources/ui/gtk3/settings.ui:3781
 msgid "You can show a touch button for each of your menus."
-msgstr ""
+msgstr "Du kan visa en pekknapp för varje meny."
 
 #: resources/ui/gtk4/settings.ui:3852 resources/ui/gtk3/settings.ui:3799
 msgid "Inactive Opacity"
-msgstr ""
+msgstr "Opacitet i inaktivt läge"
 
 #: resources/ui/gtk4/settings.ui:3880 resources/ui/gtk3/settings.ui:3827
 msgid "Show in Overview Mode"
-msgstr ""
+msgstr "Visa i översiktsläget"
 
 #: resources/ui/gtk4/settings.ui:3902 resources/ui/gtk3/settings.ui:3849
 msgid "Show in Desktop Mode"
-msgstr ""
+msgstr "Visa i skrivbordsläget"
 
 #: resources/ui/gtk4/settings.ui:3924 resources/ui/gtk3/settings.ui:3871
 msgid "Show above Fullscreen Windows"
-msgstr ""
+msgstr "Visa ovanför helskärmsfönster"
 
 #: resources/ui/gtk4/settings.ui:3983 resources/ui/gtk4/settings.ui:4427
 #: resources/ui/gtk3/settings.ui:3923 resources/ui/gtk3/settings.ui:4366
 msgid "Advanced Settings"
-msgstr ""
+msgstr "Avancerade inställningar"
 
 #: resources/ui/gtk4/settings.ui:3993 resources/ui/gtk3/settings.ui:3933
 msgid "These settings are independent of the presets."
-msgstr ""
+msgstr "Dessa inställningar är oberoende av förinställningarna."
 
 #: resources/ui/gtk4/settings.ui:4012 resources/ui/gtk3/settings.ui:3952
 msgid "Minimum Stroke Angle"
-msgstr ""
+msgstr "Minsta rörelsevinkel"
 
 #: resources/ui/gtk4/settings.ui:4022 resources/ui/gtk3/settings.ui:3962
 msgid "Smaller turns will not lead to selections."
-msgstr ""
+msgstr "Mindre svängar leder inte till något val."
 
 #: resources/ui/gtk4/settings.ui:4059 resources/ui/gtk3/settings.ui:3999
 msgid "Minimum Stroke Length"
-msgstr ""
+msgstr "Minsta rörelselängd"
 
 #: resources/ui/gtk4/settings.ui:4069 resources/ui/gtk3/settings.ui:4009
 msgid ""
 "Shorter gestures will not lead to selections.\n"
 "This is multiplied by the Global Scale value."
 msgstr ""
+"Kortare gester leder inte till något val.\n"
+"Detta multipliceras med värdet för global skala."
 
 #: resources/ui/gtk4/settings.ui:4108 resources/ui/gtk3/settings.ui:4048
 msgid "Jitter Threshold"
-msgstr ""
+msgstr "Tröskel för små rörelser"
 
 #: resources/ui/gtk4/settings.ui:4118 resources/ui/gtk3/settings.ui:4058
 msgid ""
 "Smaller movements will not be considered.\n"
 "This is multiplied by the Global Scale value."
 msgstr ""
+"Mindre rörelser beaktas inte.\n"
+"Detta multipliceras med värdet för global skala."
 
 #: resources/ui/gtk4/settings.ui:4156 resources/ui/gtk3/settings.ui:4096
 msgid "Display Timeout"
-msgstr ""
+msgstr "Visningsfördröjning"
 
 #: resources/ui/gtk4/settings.ui:4166 resources/ui/gtk3/settings.ui:4106
 msgid ""
 "Menus will be shown after this many milliseconds.\n"
 "Use this to quickly select items without showing the menu."
 msgstr ""
+"Menyer visas efter så här många millisekunder.\n"
+"Använd detta för att snabbt välja objekt utan att visa menyn."
 
 #: resources/ui/gtk4/settings.ui:4205 resources/ui/gtk3/settings.ui:4145
 msgid "Selection Timeout"
-msgstr ""
+msgstr "Valfördröjning"
 
 #: resources/ui/gtk4/settings.ui:4215 resources/ui/gtk3/settings.ui:4155
 msgid ""
 "If your pointer is stationary for this many milliseconds, \n"
 "the current item will be selected."
 msgstr ""
+"Om pekaren står stilla så här många millisekunder, \n"
+"väljs det aktuella objektet."
 
 #: resources/ui/gtk4/settings.ui:4254 resources/ui/gtk3/settings.ui:4194
 msgid "Open Windows at the Pointer"
-msgstr ""
+msgstr "Öppna fönster vid pekaren"
 
 #: resources/ui/gtk4/settings.ui:4264 resources/ui/gtk3/settings.ui:4204
 msgid ""
 "With this enabled, Fly-Pie will attempt to open any windows\n"
 "at the current pointer position."
 msgstr ""
+"När detta är aktiverat försöker Fly-Pie öppna fönster\n"
+"vid pekarens aktuella position."
 
 #: resources/ui/gtk4/settings.ui:4287 resources/ui/gtk3/settings.ui:4227
 msgid "Experimental Hover Mode"
-msgstr ""
+msgstr "Experimentellt pekarläge"
 
 #: resources/ui/gtk4/settings.ui:4297 resources/ui/gtk3/settings.ui:4237
 msgid ""
 "With this enabled, you no longer have to press a mouse button\n"
 "or hold down a modifier key during selections."
 msgstr ""
+"När detta är aktiverat behöver du inte längre trycka på en musknapp\n"
+"eller hålla ned en modifierartangent när du väljer."
 
 #: resources/ui/gtk4/settings.ui:4320 resources/ui/gtk3/settings.ui:4260
 msgid "Show Screencast Mouse"
-msgstr ""
+msgstr "Visa muspekare vid skärminspelning"
 
 #: resources/ui/gtk4/settings.ui:4330 resources/ui/gtk3/settings.ui:4270
 msgid ""
 "Shows a big additional mouse pointer visualizing mouse clicks.\n"
 "This can be used if you want to capture a video of Fly-Pie."
 msgstr ""
+"Visar en stor extra muspekare som synliggör musklick.\n"
+"Detta kan användas om du vill spela in en video av Fly-Pie."
 
 #: resources/ui/gtk4/settings.ui:4363 resources/ui/gtk3/settings.ui:4303
 msgid "Achievement Notifications"
-msgstr ""
+msgstr "Milstolpsaviseringar"
 
 #: resources/ui/gtk4/settings.ui:4373 resources/ui/gtk3/settings.ui:4313
 msgid "Show a notification whenever you complete an achievement."
-msgstr ""
+msgstr "Visa en avisering varje gång du klarar en milstolpe."
 
 #: resources/ui/gtk4/settings.ui:4447 resources/ui/gtk3/settings.ui:4398
 msgid "Load Preset"
-msgstr ""
+msgstr "Läs in förinställning"
 
 #: resources/ui/gtk4/settings.ui:4459 resources/ui/gtk3/settings.ui:4418
 msgid "Load settings from a JSON file."
-msgstr ""
+msgstr "Läs in inställningar från en JSON-fil."
 
 #: resources/ui/gtk4/settings.ui:4466 resources/ui/gtk3/settings.ui:4431
 msgid "Save the settings to a JSON file."
-msgstr ""
+msgstr "Spara inställningarna i en JSON-fil."
 
 #. Text of a button that opens a preview menu to test setting changes on-the-fly. There's a 'Play' button next to the text, so no need to say "Open Live Preview" or similar.
 #: resources/ui/gtk4/settings.ui:4489 resources/ui/gtk4/settings.ui:4763
 #: resources/ui/gtk3/settings.ui:4460 resources/ui/gtk3/settings.ui:4753
 msgid "Live Preview"
-msgstr ""
+msgstr "Liveförhandsvisning"
 
 #. Caption of the menu editor page in the window's titlebar.
 #: resources/ui/gtk4/settings.ui:4518 resources/ui/gtk3/settings.ui:5072
 msgid "Menu Editor"
-msgstr ""
+msgstr "Menyeredigerare"
 
 #: resources/ui/gtk4/settings.ui:4547 resources/ui/gtk3/settings.ui:4519
 msgid "Add a new menu item."
-msgstr ""
+msgstr "Lägg till ett nytt menyobjekt."
 
 #: resources/ui/gtk4/settings.ui:4627 resources/ui/gtk3/settings.ui:4606
 msgid "Stash"
-msgstr ""
+msgstr "Förvaring"
 
 #: resources/ui/gtk4/settings.ui:4643 resources/ui/gtk3/settings.ui:4623
 msgid "Store items here and re-use them later."
-msgstr ""
+msgstr "Förvara objekt här och återanvänd dem senare."
 
 #: resources/ui/gtk4/settings.ui:4687 resources/ui/gtk3/settings.ui:4667
 msgid "Trash"
-msgstr ""
+msgstr "Papperskorg"
 
 #: resources/ui/gtk4/settings.ui:4703 resources/ui/gtk3/settings.ui:4683
 msgid "Drop items here."
-msgstr ""
+msgstr "Släpp objekt här."
 
 #: resources/ui/gtk4/settings.ui:4733 resources/ui/gtk3/settings.ui:4713
 msgid "Restore menus from a JSON file. This will override your current menus!"
 msgstr ""
+"Återställ menyer från en JSON-fil. Detta skriver över dina nuvarande menyer!"
 
 #: resources/ui/gtk4/settings.ui:4739 resources/ui/gtk3/settings.ui:4725
 msgid "Export all menus to a JSON file."
-msgstr ""
+msgstr "Exportera alla menyer till en JSON-fil."
 
 #: resources/ui/gtk4/settings.ui:4821 resources/ui/gtk3/settings.ui:4810
 msgid "Name"
-msgstr ""
+msgstr "Namn"
 
 #: resources/ui/gtk4/settings.ui:4839 resources/ui/gtk3/settings.ui:4828
 msgid "Icon"
-msgstr ""
+msgstr "Ikon"
 
 #: resources/ui/gtk4/settings.ui:4857 resources/ui/gtk3/settings.ui:4846
 msgid ""
@@ -2094,10 +2170,13 @@ msgid ""
 "#rgb\" to the icon in order to draw a circle with the given RGB color behind "
 "the icon."
 msgstr ""
+"Ikonen kan vara en sökväg till en bildfil, ett ikonnamn från det aktuella "
+"ikontemat, en base64-kodad data-URI, text eller en emoji. Du kan lägga till "
+"\"-#rgb\" efter ikonen för att rita en cirkel med angiven RGB-färg bakom den."
 
 #: resources/ui/gtk4/settings.ui:4890 resources/ui/gtk3/settings.ui:4885
 msgid "Fixed Angle"
-msgstr ""
+msgstr "Fast vinkel"
 
 #: resources/ui/gtk4/settings.ui:4906 resources/ui/gtk3/settings.ui:4901
 msgid ""
@@ -2110,51 +2189,60 @@ msgid ""
 "be removed if an item is dragged to another position in the menu. Use -1 to "
 "disable this feature."
 msgstr ""
+"Fasta vinklar kan användas för att se till att ett objekt stannar på samma "
+"plats även när andra objekt läggs till eller tas bort. Då kan du redigera en "
+"meny även om du redan har lärt dig objektets riktning. Det finns dock en "
+"begränsning. Inom en meny måste de fasta vinklarna vara strikt stigande, så "
+"att varje fast vinkel är större än alla föregående fasta vinklar. För att "
+"undvika underligt beteende tas de fasta vinklarna bort om ett objekt dras "
+"till en annan plats i menyn. Använd -1 för att inaktivera funktionen."
 
 #: resources/ui/gtk4/settings.ui:4944 resources/ui/gtk3/settings.ui:4939
 msgid "This will open the menu."
-msgstr ""
+msgstr "Detta öppnar menyn."
 
 #: resources/ui/gtk4/settings.ui:4958 resources/ui/gtk3/settings.ui:4953
 msgid ""
 "Usually, Super + Right Mouse Button opens the window menu. With this "
 "setting, you can instead open a Fly-Pie menu."
 msgstr ""
+"Vanligtvis öppnar Super + höger musknapp fönstermenyn. Med den här "
+"inställningen kan du i stället öppna en Fly-Pie-meny."
 
 #: resources/ui/gtk4/settings.ui:4963 resources/ui/gtk3/settings.ui:4958
 msgid "Bind to Super + RMB"
-msgstr ""
+msgstr "Bind till Super + höger musknapp"
 
 #: resources/ui/gtk4/settings.ui:4979 resources/ui/gtk3/settings.ui:4974
 msgid "Show Touch Button"
-msgstr ""
+msgstr "Visa pekknapp"
 
 #: resources/ui/gtk4/settings.ui:4995 resources/ui/gtk3/settings.ui:4990
 msgid "Open in Screen Center"
-msgstr ""
+msgstr "Öppna mitt på skärmen"
 
 #: resources/ui/gtk4/settings.ui:5031 resources/ui/gtk3/settings.ui:5026
 msgid "Show Labels"
-msgstr ""
+msgstr "Visa etiketter"
 
 #. Caption of the achievements page in the window's titlebar.
 #: resources/ui/gtk4/settings.ui:5088 resources/ui/gtk3/settings.ui:5315
 msgid "Achievements"
-msgstr ""
+msgstr "Milstolpar"
 
 #. One of the buttons on the bottom of the achievements page.
 #: resources/ui/gtk4/settings.ui:5282 resources/ui/gtk3/settings.ui:5252
 msgid "In Progress"
-msgstr ""
+msgstr "Pågående"
 
 #. One of the buttons on the bottom of the achievements page.
 #: resources/ui/gtk4/settings.ui:5296 resources/ui/gtk3/settings.ui:5267
 msgid "Completed"
-msgstr ""
+msgstr "Slutförda"
 
 #: resources/ui/gtk4/settings.ui:5324 resources/ui/gtk3/settings.ui:5295
 msgid "Reset all achievements."
-msgstr ""
+msgstr "Återställ alla milstolpar."
 
 #~ msgid ""
 #~ "You can use Fly-Pie to launch applications, simulate hotkeys, open URLs "
